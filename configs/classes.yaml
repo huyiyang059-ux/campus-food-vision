@@ -1,0 +1,4 @@
+# Class taxonomy is intentionally empty until the data pilot is complete.
+# Populate each entry using the schema documented in data/manifests/README.md.
+
+classes: []

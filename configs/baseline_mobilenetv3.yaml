@@ -1,0 +1,23 @@
+# Initial baseline configuration.
+# TODO: confirm and freeze all values before Experiment E1.
+
+experiment_id: E1
+seed: 42
+
+dataset:
+  images_manifest: data/manifests/images.csv
+  classes_file: configs/classes.yaml
+  image_size: 224
+
+model:
+  architecture: mobilenet_v3_small
+  pretrained: true
+
+training:
+  batch_size: 32
+  epochs: 30
+  learning_rate: 0.001
+
+outputs:
+  checkpoint_dir: checkpoints/E1
+  log_dir: logs/E1

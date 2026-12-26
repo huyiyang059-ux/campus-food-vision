@@ -14,11 +14,32 @@ top-three dish prediction and a nutrition lookup.
 ## Repository Layout
 
 ```text
-configs/       Model, class, and project configuration files
-docs/          Proposal, report framework, and presentation materials
-src/           Application and model source code
-tests/         Automated tests
+app/                          User-facing prototype entry point
+configs/                      Runtime, model, class, and split configuration
+data/
+  manifests/                  Tracked CSV manifests; not the images themselves
+  raw/                        Original images (ignored by Git)
+  interim/                    Temporary processed data (ignored by Git)
+  processed/                  Model-ready data (ignored by Git)
+docs/                         Proposal, report framework, and presentation files
+experiments/                  Experiment records and evaluation summaries
+notebooks/                    Exploratory notebooks and analysis
+scripts/                      Team utility scripts and operational commands
+src/campus_food_vision/
+  contracts.py                Shared domain and interface data models
+  config.py                   Configuration loading boundary
+  pipeline.py                 End-to-end application orchestrator
+  cli.py                      Command-line entry point
+  data/                       Dataset manifests, validation, splitting, loading
+  models/                     Model interfaces, registry, and architectures
+  training/                   Training loop, metrics, and experiment logging
+  inference/                  Image preprocessing and top-k prediction
+  nutrition/                  Nutrition lookup and serving-size conversion
+tests/                        Automated structure, contract, and unit tests
 ```
+
+Core algorithm functions are intentionally left as documented stubs during
+the first scaffold. Implement each module behind its existing public contract.
 
 ## Data Policy
 

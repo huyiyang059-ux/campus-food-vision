@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "campus-food-vision"
+version = "0.1.0"
+description = "Campus meal recognition and nutrition estimation for Universiti Malaya"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+vision = [
+    "numpy",
+    "pandas",
+    "Pillow",
+    "scikit-learn",
+    "torch",
+    "torchvision",
+]
+app = ["streamlit"]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+cfv = "campus_food_vision.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

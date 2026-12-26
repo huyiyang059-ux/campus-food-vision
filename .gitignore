@@ -22,14 +22,19 @@ venv/
 .DS_Store
 
 # Raw and generated data
-data/raw/
-data/processed/
-data/interim/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
 datasets/
 
 # Models and experiment artifacts
-checkpoints/
-models/
+checkpoints/*
+!checkpoints/.gitkeep
+models/*
+!models/.gitkeep
 weights/
 *.pt
 *.pth
@@ -38,7 +43,10 @@ weights/
 *.safetensors
 
 # Logs and temporary files
-logs/
+logs/*
+!logs/.gitkeep
+outputs/*
+!outputs/.gitkeep
 tmp/
 *.log
 

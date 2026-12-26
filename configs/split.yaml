@@ -1,0 +1,8 @@
+# Dataset split policy. Groups are assigned as a whole to prevent leakage.
+
+seed: 42
+group_by: capture_session
+ratios:
+  train: 0.70
+  val: 0.15
+  test: 0.15
