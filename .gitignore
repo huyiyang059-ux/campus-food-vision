@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+
+# JetBrains / PyCharm
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Raw and generated data
+data/raw/
+data/processed/
+data/interim/
+datasets/
+
+# Models and experiment artifacts
+checkpoints/
+models/
+weights/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+
+# Logs and temporary files
+logs/
+tmp/
+*.log
+
+# Notebook checkpoints
+.ipynb_checkpoints/
